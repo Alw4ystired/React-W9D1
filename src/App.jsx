@@ -5,8 +5,8 @@ import viteLogo from './assets/vite.svg'
 import reactLogoAssets from './assets/reactLogo.png'
 import webDev from './assets/webDev.png'
 import './App.css'
-import Button from './assets/components/Button'
-import Image from './assets/components/Image'
+import Button from './components/Button'
+import Image from './components/Image'
 
 const App = () => {
   // const [count, setCount] = useState(0)
